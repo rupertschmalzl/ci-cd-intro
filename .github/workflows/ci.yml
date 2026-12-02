@@ -42,7 +42,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check secrets
-        run: echo "User: ${{ secrets.AZURE_USERNAME != '' }} / Pass: ${{ secrets.AZURE_PASSWORD != '' }}"
+        run: |
+          echo "User: ${{ secrets.AZURE_USERNAME != '' }} / Pass: ${{ secrets.AZURE_PASSWORD != '' }}"
       - name: Setup Docker Buildx
         uses: docker/setup-buildx-action@v3
       - name: Log into registry ${{ env.REGISTRY }}

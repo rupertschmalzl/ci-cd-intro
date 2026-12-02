@@ -8,8 +8,8 @@ permissions:
   contents: read
 
 env:
-  REGISTRY: <Anmeldeserver>
-  IMAGE_NAME: <Anmeldeserver>/ci-intro:latest
+  REGISTRY: ruperts.azurecr.io
+  IMAGE_NAME: ruperts.azurecr.io/ci-intro:latest
 
 jobs:
   build:

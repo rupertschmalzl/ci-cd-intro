@@ -9,7 +9,7 @@ from app.mappers import convert_to_square_matrix, convert_route_to_positions
 from app.schema import TspSolverInput, TspSolverResult
 from app.tsp import tsp_bruteforce
 
-app = FastAPI()
+app = FastAPI(version="1.0.0")
 
 
 @app.get("/")
